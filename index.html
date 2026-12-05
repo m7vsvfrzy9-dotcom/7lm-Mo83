@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حلم | HULM</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #09070f;
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: #100c19;
+            border-bottom: 1px solid #292039;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: #a66cff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 110px 20px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            color: #b47aff;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: #bbb;
+            font-size: 18px;
+            line-height: 2;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 14px 35px;
+            background: #8745db;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #a66cff;
+        }
+
+        .features {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: 32px;
+            margin-bottom: 35px;
+            color: #b47aff;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: #171122;
+            border: 1px solid #35234e;
+            border-radius: 15px;
+            padding: 30px;
+            width: 260px;
+        }
+
+        .card h3 {
+            color: #b47aff;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #bbb;
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #888;
+            border-top: 1px solid #292039;
+            margin-top: 70px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">حلم | HULM</div>
+
+    <nav>
+        <a href="#home">الرئيسية</a>
+        <a href="#features">المميزات</a>
+        <a href="#plans">الباقات</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>حلم | HULM</h1>
+    <p>
+        بوت ديسكورد متكامل لإدارة سيرفرك بسهولة.<br>
+        أدوات متعددة وتجربة استخدام مميزة.
+    </p>
+
+    <a href="#plans" class="btn">اكتشف الباقات</a>
+</section>
+
+<section class="features" id="features">
+    <h2>مميزات حلم</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>الإدارة</h3>
+            <p>أنظمة إدارية تساعدك على تنظيم سيرفرك.</p>
+        </div>
+
+        <div class="card">
+            <h3>الحماية</h3>
+            <p>أدوات لحماية السيرفر وإدارته.</p>
+        </div>
+
+        <div class="card">
+            <h3>التذاكر</h3>
+            <p>نظام تذاكر لخدمة أعضاء السيرفر.</p>
+        </div>
+    </div>
+</section>
+
+<section class="features" id="plans">
+    <h2>الباقات</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>FREE</h3>
+            <p>الباقة المجانية من حلم.</p>
+        </div>
+
+        <div class="card">
+            <h3>PREMIUM</h3>
+            <p>مميزات إضافية وتجربة متقدمة.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    جميع الحقوق محفوظة © HULM 2026
+</footer>
+
+</body>
+</html>
